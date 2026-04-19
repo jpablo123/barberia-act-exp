@@ -1,0 +1,14 @@
+{
+  "reservas": [
+    {
+      "nombre": "Pedro Ramírez",
+      "servicio": "Fade + barba",
+      "fecha": "2025-04-22",
+      "hora": "14:30",
+      "barbero": "Carlos",
+      "estado": "pendiente",
+      "id": "2"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
